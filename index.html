@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"
+        content="width=device-width, height=device-height,
+        initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .ui-btn.active {
+      background-color: #FFD700;
+      transform: scale(1.1);
+      transition: 0.25s ease;
+    }
+  </style>
+</head>
+
+<body ontouchstart="">
+
+<div id="bottom-ui">
+  <div class="ui-row">
+    <button class="ui-btn primary" onclick="selectAsset('model1')">
+      🌼 Snowdrop
+    </button>
+    <button class="ui-btn primary" onclick="selectAsset('model2')">
+      🌸 Crocus
+    </button>
+  </div>
+
+  <div class="ui-row">
+    <button class="ui-btn danger" onclick="resetAR()">
+      <i class="fas fa-sync-alt"></i> Reset
+    </button>
+    <button class="ui-btn" onclick="takeSnapshot()">
+      <i class="fas fa-camera"></i> Photo
+    </button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/addons/p5.sound.min.js"></script>
+<script src="sketch.js"></script>
+
+</body>
+</html>
